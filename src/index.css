@@ -1,1 +1,19 @@
 @import "tailwindcss";
+/* body {
+  font-family: "DM Sans";
+} */
+@font-face {
+  font-family: "DM Sans";
+  src: url("./assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf");
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf");
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "DM Sans Italic";
+  src: url("./assets/fonts/DM_Sans/DMSans-Italic-VariableFont_opsz,wght.ttf");
+  font-weight: 100 900;
+}
